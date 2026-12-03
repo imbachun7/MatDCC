@@ -1,0 +1,30 @@
+[
+  {
+    "suite": "main",
+    "source": "src/main_engine.py",
+    "sha256": "6e21341644d88111464d42f0f30c9c5793c519e01d963089615e9c6ef4724d49",
+    "changes": "None; byte-for-byte copied archived candidate engine",
+    "provenance": "Archived results did not store generating-script hash"
+  },
+  {
+    "suite": "external",
+    "source": "src/external_engine.py",
+    "sha256": "117ae5fea20801bf2c99301bfd11599d85a1813de36e02b9962eb6ddba1a45d7",
+    "changes": "None; byte-for-byte copied archived candidate engine",
+    "provenance": "Archived results did not store generating-script hash"
+  },
+  {
+    "suite": "oort",
+    "source": "src/oort_engine.py",
+    "sha256": "cdc17cb5d2553630a65037bf2e037798bdb4940ac7d474b5b326097cd44c3a65",
+    "changes": "None; byte-for-byte copied archived candidate engine",
+    "provenance": "Archived results did not store generating-script hash"
+  },
+  {
+    "suite": "fedppo",
+    "source": "src/fedppo_engine.py",
+    "sha256": "3f76d56edf98b4230ee41ff9a4b452068fb463354ab283dc4d82c30bb53a50bb",
+    "changes": "None; byte-for-byte copied archived candidate engine",
+    "provenance": "Archived results did not store generating-script hash"
+  }
+]

@@ -1,0 +1,11 @@
+data/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.zip
+*.parquet
+*.pt
+*.pth
+*.log
