@@ -8,6 +8,23 @@ deficits. A selector then chooses the clients that participate in training.
 This release covers the Dataset A experiments. See [the validation record](VALIDATION.md)
 for measured results and [the Chinese guide](运行说明.md) for run instructions.
 
+## Standalone paper implementation
+
+Start with **[matdcc.py](matdcc.py)** to read the algorithm. This single file
+implements Sections 2.1--2.3 using NumPy only, without importing the archived
+experiment engines. Run a synthetic 40-client demonstration with:
+
+```bash
+python matdcc.py
+```
+
+It prints the 15-client candidate pool, its construction trace, and the five
+clients sampled for training. No dataset or GPU is needed for this demo.
+See [the algorithm guide](docs/algorithm.md) for inputs, equation mapping,
+state updates and validation scope. `run_experiment.py` continues to use the
+archived engines for historical experiment reproduction; the standalone file
+is an additional paper implementation, not a replacement training pipeline.
+
 ## What is included
 
 - Dataset A main comparisons and mechanism ablations (`main`).
